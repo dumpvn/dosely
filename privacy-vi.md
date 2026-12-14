@@ -20,7 +20,7 @@ Khi bạn bấm quét toa, Tìm hiểu thuốc, Gợi ý ăn uống, Bài đọc
 App không gửi tên người dùng thuốc. Chúng tôi không nhận và không lưu những dữ liệu này. Xem chính sách của OpenAI: https://openai.com/policies/privacy-policy
 
 ## 3. Quảng cáo (Google AdMob)
-Bản phát hành trên Google Play hiện quảng cáo của Google AdMob. App chỉ xin **quảng cáo không cá nhân hoá** và không gửi dữ liệu sức khoẻ cho AdMob. SDK của Google tự thu: mã quảng cáo của máy, địa chỉ IP, loại máy, hệ điều hành và lượt xem/bấm quảng cáo, để hiện quảng cáo, đo lường và chống gian lận. Ở EU và Vương quốc Anh, app hỏi bạn đồng ý trước. Xem: https://policies.google.com/technologies/ads
+Bản phát hành trên Google Play hiện quảng cáo của Google AdMob. App chỉ xin **quảng cáo không cá nhân hoá** và không gửi dữ liệu sức khoẻ cho AdMob. SDK của Google tự thu: mã quảng cáo của máy, địa chỉ IP, loại máy, hệ điều hành và lượt xem/bấm quảng cáo, để hiện quảng cáo, đo lường và chống gian lận. Ở Khu vực kinh tế châu Âu (EEA), Vương quốc Anh và Thuỵ Sĩ, app hỏi bạn đồng ý trước. Xem: https://policies.google.com/technologies/ads
 
 ## 4. Báo cáo nội dung ChatGPT
 Khi bạn bấm "Báo nội dung sai hoặc xúc phạm" và gửi, app gửi tới biểu mẫu Google Forms của chúng tôi (hoặc thư điện tử nếu bạn chọn):
